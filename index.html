@@ -1,0 +1,51 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Post Explorer</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+    <header class="navbar">
+    <div class="logo">
+        <a href="index.html">Post Explorer</a>
+    </div>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="pages/explore.html">Explore</a>
+        <a href="pages/favorites.html">Favourites</a>
+        <a href="pages/contact.html">Contact</a>
+    </nav>
+</header>
+
+    <main>
+        <section class="hero">
+            <!-- Hero content will be added here -->
+        </section>
+<section class="search-section">
+    <input
+        type="text"
+        id="searchInput"
+        placeholder="Search posts by title..."
+    >
+</section>
+        <section id="results" class="card-grid">
+            <!-- Post cards will appear here -->
+        </section>
+    </main>
+
+    <footer>
+         <p>&copy; 2026 Post Explorer. All rights reserved.</p>
+    <p>Discover and explore interesting posts.</p>
+    </footer>
+
+    <script src="js/api.js" defer></script>
+<script src="js/storage.js" defer></script>
+<script src="js/app.js" defer></script>
+</body>
+</html>

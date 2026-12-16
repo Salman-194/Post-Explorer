@@ -30,3 +30,12 @@
 - [ ] Update README with screenshots
 - [ ] Push final code to GitHub
 - [ ] Deploy using GitHub Pages
+
+## Project Timeline
+
+| Milestone | Activities | Status |
+|---|---|---|
+| Milestone 1 | Project Setup and Design | Completed |
+| Milestone 2 | Frontend Development | Pending |
+| Milestone 3 | JavaScript Functionality | Pending |
+| Milestone 4 | Testing and Deployment | Pending |
