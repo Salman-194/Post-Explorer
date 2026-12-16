@@ -53,3 +53,7 @@ Data is fetched from [JSONPlaceholder](https://jsonplaceholder.typicode.com/post
 ## Author
 
 Salman Butt D.
+
+## Live Demo
+
+Visit the deployed website: https://salman-194.github.io/Post-Explorer/
