@@ -21,3 +21,16 @@
 - [x] GitHub Pages deployment successful.
 - [x] Live website loads successfully.
 - [x] Main application features tested on the deployed website.
+
+## API State Testing
+
+- [x] Loading message displays while fetching posts.
+- [x] Posts display successfully after API response.
+- [x] Empty state displays when API returns an empty array.
+- [x] Friendly error message displays when API request fails.
+
+## LocalStorage Testing
+
+- [x] Favourite posts persist after browser refresh.
+- [x] Invalid JSON data is handled without crashing the application.
+- [x] Favourite data can be added and removed successfully.
