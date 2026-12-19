@@ -98,3 +98,32 @@
 ## GitHub Repository
 
 https://github.com/Salman-194/Post-Explorer
+
+## Definition of Done
+
+1. **Post Explorer:** Posts load successfully from the API and display correctly without console errors.
+2. **Search:** Users can search posts by title and see matching results.
+3. **Favourites:** Users can add and remove favourite posts, and the changes persist after refresh.
+
+## Git Commit Message Examples
+
+| Bad Commit Message | Improved Commit Message |
+|---|---|
+| update | docs: update project documentation |
+| changes | fix: correct favourite toggle functionality |
+| final2 | feat: complete Post Explorer MVP features |
+| asdf | style: improve responsive card layout |
+
+## Clean Folder and File Naming Habits
+
+1. Use meaningful and descriptive file names such as `api.js`, `storage.js`, and `validation.js`.
+2. Organize files into separate folders based on their purpose, such as `js/`, `css/`, `pages/`, and `docs/`.
+3. Maintain consistent naming conventions and avoid unnecessary duplicate files.
+
+## Five-Step Build Loop
+
+1. **Plan:** Understand the feature requirements and decide what needs to be built.
+2. **Build:** Write the code and implement the feature.
+3. **Test:** Check whether the feature works correctly in the browser.
+4. **Fix:** Identify and resolve any errors or unexpected behaviour.
+5. **Commit & Push:** Save the completed changes using a meaningful Git commit and push them to GitHub.

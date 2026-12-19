@@ -12,10 +12,10 @@ async function fetchPosts() {
 
         const posts = await response.json();
 
-        return posts;
+       return posts;
 
     } catch (error) {
         console.error("API Error:", error);
-        return [];
+        throw error;
     }
 }

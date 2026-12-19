@@ -1,6 +1,16 @@
 // Get Favourite Posts
 function getFavourites() {
-    return JSON.parse(localStorage.getItem("favourites")) || [];
+    try {
+        const favourites = JSON.parse(
+            localStorage.getItem("favourites")
+        );
+
+        return Array.isArray(favourites) ? favourites : [];
+
+    } catch (error) {
+        console.error("LocalStorage Error:", error);
+        return [];
+    }
 }
 
 // Save Favourite Posts
